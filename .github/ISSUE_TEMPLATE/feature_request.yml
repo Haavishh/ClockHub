@@ -1,0 +1,32 @@
+name: Feature Request
+description: Suggest a new theme, font, or capability for the clock
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Have an idea for a new theme or feature? Share it below!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Summary
+      description: Describe the feature or enhancement you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Use Case
+      description: Why would this feature be useful?
+    validations:
+      required: false
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design / Behavior
+      description: Describe how you envision this looking or working.
+    validations:
+      required: false

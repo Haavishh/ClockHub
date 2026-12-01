@@ -1,0 +1,6 @@
+{
+  "name": "Customizable Digital Clock",
+  "description": "A highly customizable full-screen digital clock focusing on aesthetic typography and distinct visual themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
